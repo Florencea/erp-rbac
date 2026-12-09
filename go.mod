@@ -1,8 +1,8 @@
 module github.com/Florencea/erp-rbac
 
-go 1.27.4
+go 1.27.5
 
-require modernc.org/sqlite v1.62.0
+require modernc.org/sqlite v1.64.0
 
 require (
 	github.com/dustin/go-humanize v1.1.0 // indirect
